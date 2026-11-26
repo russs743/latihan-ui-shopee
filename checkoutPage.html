@@ -1,0 +1,244 @@
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <header>
+      <div id="headerCheckout"></div>
+    </header>
+    <main>
+      <div class="checkout-content">
+        <div class="checkout-container">
+          <div class="address-box">
+            <div class="address-border"></div>
+            <div class="address-box-title">
+              <img src="assets/icons8-location-24.png" alt="location" />
+              <h2>Alamat Pengiriman</h2>
+            </div>
+            <div class="address">
+              <div class="address-details">
+                <div class="address-detail-contact">
+                  Rusydi (+62) 819 9618 6653
+                </div>
+                <div>
+                  jalan sekar arum no 30 (kamar nomor 11), KOTA BANDUNG -
+                  BUAHBATU (MARGACINTA), JAWA BARAT, ID 40286
+                </div>
+              </div>
+
+              <div class="address-actions">
+                <div class="address-actions-primary">utama</div>
+                <div class="address-actions-edit">ubah</div>
+              </div>
+            </div>
+          </div>
+          <div class="detail-product-checkout">
+            <div class="detail-product-checkout2">
+              <div>produk dipesan</div>
+              <div class="detail-product-detail">
+                <div>harga satuan</div>
+                <div>jumlah</div>
+                <div>subtotal produk</div>
+              </div>
+            </div>
+            <div class="nama-toko">
+              <div class="title-toko">
+                <img src="assets/icons8-shop-80.png" alt="" />
+                <h3>HP Best.ID</h3>
+              </div>
+              <div class="title-toko">
+                <img src="assets/icons8-chat-64.png" alt="" />
+                <h3 class="chat-sekarang">chat sekarang</h3>
+              </div>
+            </div>
+            <div class="detail-product-checkout2">
+              <div class="detail-product-title">
+                <img src="assets/images (7).jpg" alt="" />
+                <div class="">
+                  <span>Horizon Power 2 5G 8GB+256GB | Android 15 | 6</span>
+                </div>
+                <div>
+                  <span>Variasi: White | 8+256GB</span>
+                </div>
+              </div>
+              <div class="detail-product-jumlah">
+                <div class="detail-product-harga">
+                  <span>Rp1.160.000</span>
+                  <img
+                    width="25"
+                    height="25"
+                    src="https://img.icons8.com/external-sbts2018-solid-sbts2018/58/ee4d2d/external-discount-ecommerce-basic-1-sbts2018-solid-sbts2018.png"
+                    alt="external-discount-ecommerce-basic-1-sbts2018-solid-sbts2018"
+                  />
+                  <p>Rp1.300.000</p>
+                </div>
+                <div><span>1</span></div>
+                <div><span>Rp1.160.000</span></div>
+              </div>
+            </div>
+            <div class="detail-product-proteksi">
+              <div class="checkbox-proteksi">
+                <input type="checkbox" name="checkbox" id="protection-check" />
+                <div class="protection-text">
+                  <p class="protection-title">proteksi gadget</p>
+                  <p class="protection-desc">
+                    Dapatkan kompensasi untuk pencurian, cairan, dan kerusakan
+                    tak sengaja selama 12 bulan <span>pelajari</span>
+                  </p>
+                </div>
+              </div>
+              <div class="protection-jumlah">
+                <p>Rp115.000</p>
+                <p>1</p>
+                <p>Rp115.000</p>
+              </div>
+            </div>
+            <div class="detail-product-shipping">
+              <div class="shipping-message">
+                <label for="order-message">Pesan:</label>
+                <input
+                  type="text"
+                  id="order-message"
+                  placeholder="(Opsional) Tinggalkan pesan"
+                />
+              </div>
+
+              <div class="shipping-options">
+                <div class="shipping-main">
+                  <div class="shipping-detail">
+                    <span class="shipping-label">Opsi Pengiriman:</span>
+                    <span class="shipping-date">28 - 30 Nov</span>
+                    <span class="shipping-type">Hemat Kargo</span>
+                    <span class="shipping-voucher">
+                      Voucher s.d. Rp10.000 jika pesanan terlambat.
+                      <span class="info-icon" title="Syarat & ketentuan berlaku"
+                        >?</span
+                      >
+                    </span>
+                  </div>
+
+                  <div class="shipping-action">
+                    <a href="#" class="shipping-change">Ubah</a>
+                    <span class="shipping-cost">Rp3.500</span>
+                  </div>
+                </div>
+
+                <div class="shipping-alt">
+                  <span class="truck-icon"><img src="assets/icons8-delivery-truck-48.png" alt=""></span>
+                  <span class="alt-date">28 Nov</span>
+                  <span>dengan Reguler &rsaquo;</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="detail-product-total">
+              <span class="total-text">Total Pesanan (1 Produk):</span>
+              <span class="total-price">Rp1.278.500</span>
+            </div>
+          </div>
+          <div class="checkout-voucher-box">
+            <div class="voucher-row">
+              <div class="voucher-left">
+                <span class="voucher-title">Voucher Shopee</span>
+              </div>
+              <div class="voucher-right">
+                <button type="button" class="btn-select-voucher">
+                  Pilih Voucher
+                </button>
+              </div>
+            </div>
+
+            <div class="coin-row">
+              <div class="coin-left">
+                <span class="coin-title">Koin Shopee</span>
+                <span class="coin-status">Koin tidak dapat ditukarkan</span>
+              </div>
+              <div class="coin-right">
+                <span class="coin-amount">[-Rp0]</span>
+                <input type="checkbox" class="coin-checkbox" disabled />
+              </div>
+            </div>
+          </div>
+          <div class="checkout-payment-box">
+            <div class="payment-method-section">
+              <div class="payment-method-title">Metode Pembayaran</div>
+
+              <div class="payment-options">
+                <button type="button" class="payment-btn">Debit Instan</button>
+                <button type="button" class="payment-btn" disabled>
+                  Saldo ShopeePay (Rp154)
+                </button>
+                <button type="button" class="payment-btn">COD</button>
+                <button type="button" class="payment-btn" disabled>
+                  COD - Cek Dulu
+                </button>
+                <button type="button" class="payment-btn" disabled>QRIS</button>
+                <button type="button" class="payment-btn is-active">
+                  Transfer Bank
+                </button>
+                <button type="button" class="payment-btn">
+                  Kartu Kredit/Debit
+                </button>
+                <button type="button" class="payment-btn">
+                  Cicilan Kartu Kredit
+                </button>
+                <button type="button" class="payment-btn">
+                  Bayar Tunai di Mitra/Agen
+                </button>
+              </div>
+            </div>
+
+            <div class="payment-summary-section">
+              <div class="summary-table">
+                <div class="summary-row">
+                  <span class="summary-label">Subtotal Pesanan</span>
+                  <span class="summary-value">Rp12.238.800</span>
+                </div>
+
+                <div class="summary-row">
+                  <span class="summary-label">Subtotal Pengiriman</span>
+                  <span class="summary-value">Rp3.500</span>
+                </div>
+
+                <div class="summary-row">
+                  <span class="summary-label">
+                    Biaya Layanan
+                    <span class="summary-help" title="Biaya layanan transaksi"
+                      >?</span
+                    >
+                  </span>
+                  <span class="summary-value">Rp3.000</span>
+                </div>
+
+                <div class="summary-row">
+                  <span class="summary-label">Diskon Produk</span>
+                  <span class="summary-value is-discount">-Rp1.439.800</span>
+                </div>
+
+                <div class="summary-row">
+                  <span class="summary-label">Voucher Diskon</span>
+                  <span class="summary-value is-discount">-Rp250.000</span>
+                </div>
+
+                <div class="summary-row is-total">
+                  <span class="summary-label">Total Pembayaran</span>
+                  <span class="summary-value">Rp10.555.500</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="payment-footer">
+              <button type="button" class="btn-checkout-submit">
+                Buat Pesanan
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
